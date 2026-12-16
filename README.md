@@ -69,8 +69,11 @@ tessera
 ### Homebrew (macOS & Linux)
 
 ```sh
-brew tap Vs153698/tessera-releases https://github.com/Vs153698/tessera-releases
-brew install tessera
+brew tap vs153698/tessera-releases https://github.com/Vs153698/tessera-releases
+brew trust vs153698/tessera-releases
+brew install --formula vs153698/tessera-releases/tessera   # browser CLI
+# or desktop app (.app):
+brew install --cask vs153698/tessera-releases/tessera
 tessera
 ```
 
