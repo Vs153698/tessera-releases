@@ -1,6 +1,6 @@
 cask "tessera" do
   version "0.1.0"
-  sha256 "REPLACE_WITH_SHA256_MACOS_DMG"
+  sha256 "673f33bcc7372e3cd93773d7ca1be437c93c2bd655fc56eb07b75c24352eb9a8"
 
   url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/Tessera_#{version}_aarch64.dmg"
   name "Tessera"

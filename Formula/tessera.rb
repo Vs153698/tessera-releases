@@ -7,17 +7,17 @@ class Tessera < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/tessera-aarch64-apple-darwin.tar.gz"
-      sha256 "REPLACE_WITH_SHA256_AARCH64_APPLE_DARWIN"
+      sha256 "f1e48df6353b2425fd25285d705f34fe3fe120987b2af62c5466986753c48dda"
     else
       url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/tessera-x86_64-apple-darwin.tar.gz"
-      sha256 "REPLACE_WITH_SHA256_X86_64_APPLE_DARWIN"
+      sha256 "4c498cd9e9d240e2b39921b85bf8fcbbc1d0f17b84d224d6760422644aae1576"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/tessera-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "REPLACE_WITH_SHA256_X86_64_UNKNOWN_LINUX_GNU"
+      sha256 "4819e53cc253b68f214112c995d1a0427dc985b087c918596d7c7deab017635c"
     end
   end
 
