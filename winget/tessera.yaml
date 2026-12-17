@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 PackageIdentifier: Vs153698.Tessera
-PackageVersion: 0.1.0
+PackageVersion: 0.1.1
 PackageLocale: en-US
 Publisher: Tessera
 PublisherUrl: https://github.com/Vs153698/tessera-releases
@@ -8,12 +8,12 @@ PackageName: Tessera
 PackageUrl: https://github.com/Vs153698/tessera-releases
 License: Apache-2.0
 ShortDescription: Fast local Python and AI notebook desktop app and CLI.
-ReleaseNotesUrl: https://github.com/Vs153698/tessera-releases/releases/tag/v0.1.0
+ReleaseNotesUrl: https://github.com/Vs153698/tessera-releases/releases/tag/v0.1.1
 Installers:
   - Architecture: x64
     InstallerType: nullsoft
-    InstallerUrl: https://github.com/Vs153698/tessera-releases/releases/download/v0.1.0/Tessera_0.1.0_x64-setup.exe
-    InstallerSha256: 17ba8fd3071749eda147f5f08c061c4848dbe8ff9fb5f4d7a789793399029eee
+    InstallerUrl: https://github.com/Vs153698/tessera-releases/releases/download/v0.1.1/Tessera_0.1.1_x64-setup.exe
+    InstallerSha256: a5ee7b4638dd908ac8ce1d06eb4e581e062cd121c2413f57eabe79c0c4cb6a45
     UpgradeBehavior: install
 ManifestType: singleton
 ManifestVersion: 1.6.0
