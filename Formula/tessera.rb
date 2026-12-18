@@ -1,23 +1,23 @@
 class Tessera < Formula
   desc "Fast local Python and AI notebook workspace (browser CLI)"
   homepage "https://github.com/Vs153698/tessera-releases"
-  version "0.1.3"
+  version "0.1.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/tessera-aarch64-apple-darwin.tar.gz"
-      sha256 "a02737aec547090359b9d5c82ec5474a30e88ae891b2d5b3da3ea558ec60afdc"
+      sha256 "7c1dec445ab623bf0bb91e77f0b7bf6581792353606eaa23a05007d5f1e858e2"
     else
       url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/tessera-x86_64-apple-darwin.tar.gz"
-      sha256 "4daeb8f041185d4b8c76ac91eec4a585eb4607c2eac284200e74ee70a0a8c49e"
+      sha256 "dcfc1218770978fb902f7c12f3c3ef97fcd59a9acd0fda317a11eb6250d552df"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/tessera-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d574c5578dd52a221edb006b85cefe3da816392237ad3a91d45a3fdccb600459"
+      sha256 "c21f22eb237c1849f53175d98bae9d944955324d613bb9bfeb7cec9617ce5ba7"
     end
   end
 

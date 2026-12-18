@@ -45,7 +45,7 @@ Download the latest installer from [**Releases**](https://github.com/Vs153698/te
 
 ### macOS installation tip
 
-Open the `.dmg` and drag **Tessera** into **Applications**. On first launch, if macOS displays a Gatekeeper prompt for an unsigned Developer ID build, right-click **Tessera.app → Open** once.
+Open the `.dmg` and drag **Tessera** into **Applications**. Builds are currently ad-hoc signed without an Apple Developer ID notarization ticket — if macOS Gatekeeper blocks the first launch, allow it in **System Settings → Privacy & Security → Open Anyway**, run `xattr -cr /Applications/Tessera.app`, or install via `brew install --cask --no-quarantine vs153698/tessera-releases/tessera`.
 
 ---
 

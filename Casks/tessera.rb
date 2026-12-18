@@ -1,6 +1,6 @@
 cask "tessera" do
-  version "0.1.3"
-  sha256 "de80a07f94425560d8fa9040591df903f9387842e193ca47a1d989e64c742914"
+  version "0.1.4"
+  sha256 "e467d474680b7324df07ca1f7caa08c30625a059bdb1e2f2807effd34b88a8ac"
 
   url "https://github.com/Vs153698/tessera-releases/releases/download/v#{version}/Tessera_#{version}_aarch64.dmg"
   name "Tessera"
@@ -13,6 +13,12 @@ cask "tessera" do
   end
 
   app "Tessera.app"
+
+  caveats <<~EOS
+    Tessera is not yet notarized by Apple. If macOS Gatekeeper blocks the first launch,
+    install with `--no-quarantine` or run:
+      xattr -cr /Applications/Tessera.app
+  EOS
 
   zap trash: [
     "~/Library/Application Support/dev.tessera.desktop",
